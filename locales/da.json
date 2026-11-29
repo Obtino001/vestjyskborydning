@@ -543,7 +543,7 @@
         "accept_marketing_checkbox_label": "Giv mig besked, når næste bo åbner"
       },
       "shipping_errors": {
-        "empty_state": "Fri levering, indtil boet lukker 29. november."
+        "empty_state": "Fri levering, indtil boet lukker i aften kl. 23.59."
       },
       "payment": {
         "card_security_notice": "Din betaling håndteres sikkert og krypteret gennem NETS. Vi gemmer aldrig dine kortoplysninger. ",
