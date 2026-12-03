@@ -72,23 +72,23 @@
             "collection": "oreringe"
           }
         },
-        "featured_collection_WnQVHi": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "halskaeder"
-          }
-        },
         "featured_collection_tDwMzj": {
           "type": "featured_collection",
           "settings": {
             "collection": "ringe"
           }
+        },
+        "featured_collection_WnQVHi": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "halskaeder"
+          }
         }
       },
       "block_order": [
         "featured_collection_B9xg4f",
-        "featured_collection_WnQVHi",
-        "featured_collection_tDwMzj"
+        "featured_collection_tDwMzj",
+        "featured_collection_WnQVHi"
       ],
       "name": "t:sections.collection-list.presets.name",
       "settings": {
