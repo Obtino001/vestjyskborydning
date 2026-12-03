@@ -118,6 +118,7 @@
         "text_qKKCik",
         "button_jKpwUa"
       ],
+      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "height": "adapt",
