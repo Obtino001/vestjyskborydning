@@ -75,13 +75,13 @@
         "featured_collection_WnQVHi": {
           "type": "featured_collection",
           "settings": {
-            "collection": "ringe"
+            "collection": "halskaeder"
           }
         },
         "featured_collection_tDwMzj": {
           "type": "featured_collection",
           "settings": {
-            "collection": "halskaeder"
+            "collection": "ringe"
           }
         }
       },
