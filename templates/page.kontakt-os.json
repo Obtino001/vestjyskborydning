@@ -105,7 +105,6 @@
         },
         "button_jKpwUa": {
           "type": "button",
-          "disabled": true,
           "settings": {
             "button_label": "Button label",
             "button_link": "",
@@ -118,7 +117,6 @@
         "text_qKKCik",
         "button_jKpwUa"
       ],
-      "disabled": true,
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
         "height": "adapt",
