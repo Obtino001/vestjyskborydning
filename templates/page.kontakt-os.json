@@ -40,7 +40,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "image": "shopify://shop_images/hf_20261109_184628_5b9cca9b-654f-4aaa-be07-194ef5c04bcf.jpg",
+        "image": "shopify://shop_images/hf_20261109_184628_5b9cca9b-654f-4aaa-be07-194ef5c04bcf.avif",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -120,7 +120,6 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
-        "image": "shopify://shop_images/hf_20261109_190744_941d36f1-94bf-4720-9a9e-a97e8ac83944.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
