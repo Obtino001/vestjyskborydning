@@ -181,6 +181,7 @@
       "blocks": {
         "heading_mytBVq": {
           "type": "heading",
+          "disabled": true,
           "settings": {
             "heading": "Aktuelt bo",
             "heading_size": "h1"
@@ -188,6 +189,7 @@
         },
         "text_cNnYAU": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>Agnete Ravn · Smykkebutik, Lemvig · Åbent til 29. november 2026</p><p><strong>Afsluttede boer</strong><br/><br/>Ellen Vestergaard · Keramik, Struer · Boet lukkede 24. januar 2026.<br/><br/>Bodil Toft · Sølv og rav, Thisted · Boet lukkede 17. marts 2026</p><p></p><p><strong>Kommende boer</strong><br/></p><p>Ringkøbing, marts.</p><p>Øvrige kommende boer annonceres her.</p>"
           }
